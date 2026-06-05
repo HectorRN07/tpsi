@@ -1,0 +1,91 @@
+<div class="dashboard">
+  <header class="topbar">
+    <div class="brand">
+    
+      <span class="logo-text">NTech</span>
+    </div>
+    <div class="user-info">
+      <h4>Sesion: <span class="user-name">{{ user()?.name }}</span></h4>
+      <button class="btn-logout" (click)="logout()">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <main class="content">
+    <div class="welcome">
+      <h1>Bienvenido a Ntech  </h1>
+      <p>Este es nuestro catalogo</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon"> </div>
+        <div class="card-info">
+          <img class="imagenes" src="https://www.mgtech.cl/wp-content/uploads/2023/05/Fotos-web-1-2.jpg" alt="">
+          <span class="card-label">Mantenimiento Basico</span>
+          <span class="card-value">$200</span>
+        </div>
+      </div>
+      <div class="card">
+       
+        <div class="card-info">
+          <img class="imagenes" src="https://mylaptopcenter.com.mx/wp-content/uploads/2025/01/pc2.png" alt="">
+          <span class="card-label">Mantenimiento Performance</span>
+          <span class="card-value">$350</span>
+        </div>
+      </div>
+      <div class="card">
+       
+        <div class="card-info">
+          <img class="imagenes" src="https://mylaptopcenter.com.mx/wp-content/uploads/2025/01/pc1-768x541.png" alt="">
+          <span class="card-label">Reparacion</span>
+          <span class="card-value">$200 de mano de obra + costo de pieza</span>
+        </div>
+
+      </div>
+      <div class="card">
+      
+        <div class="card-info">
+          <img class="imagenes" src="https://www.webquestcreator2.com/majwq/files/files_user/74799/6165-windows.png" alt="">
+          <span class="card-label">Intalacion de SO</span>
+          <span class="card-value">$120</span>
+        </div>
+      </div>
+      <div class="card">
+       
+        <div class="card-info">
+          <img class="imagenes" src="https://cdn11.bigcommerce.com/s-lzp9z1nb0i/images/stencil/1280x1280/products/339/623/1B-DD2000__00775.1577202368.jpg?c=1" alt="">
+          <span class="card-label">Cambio de disco</span>
+          <span class="card-value">$250</span>
+        </div>
+
+      </div>
+      <div class="card">
+       
+        <div class="card-info">
+          <img class="imagenes" src="https://staticfiles.acronis.com/images/blog-cover/d386cd1feb19e749b7aa01ba8297e808.webp" alt="">
+          <span class="card-label">Migracion de datos</span>
+          <span class="card-value">$100</span>
+        </div>
+
+      </div>
+      <div class="card">
+       
+        <div class="card-info">
+          <img class="imagenes" src="https://digitalek.com/wp-content/uploads/2024/09/componentes.png" alt="">
+          <span class="card-label">Cambio de componentes</span>
+          <span class="card-value">$100</span>
+        </div>
+    </div>
+    <div class="card">
+       
+        <div class="card-info">
+          <img class="imagenes" src="https://www.digitecnia.com/wp-content/uploads/2019/08/diagnostico-de-computadoras.jpeg" alt="">
+          <span class="card-label">Diagnostico</span>
+          <span class="card-value">$50</span>
+        </div>
+    </div>
+    
+
+      </div>
+  </main>
+</div>
