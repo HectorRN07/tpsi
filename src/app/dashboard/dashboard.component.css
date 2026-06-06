@@ -24,12 +24,12 @@ background: linear-gradient(179deg,rgba(255, 255, 255, 1) 0%, rgba(176, 176, 176
 .user-name { font-size: 0.875rem; color: rgba(0, 0, 0, 0.5); }
 
 .btn-logout {
-  background: rgba(255,255,255,0.05);
-  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(112, 109, 109, 0.374);
+  border: 1px solid rgba(255, 255, 255, 0.559);
   border-radius: 8px;
-  color: rgba(0, 0, 0, 0.6);
+  color: rgba(0, 0, 0, 0.678);
   font-family: 'DM Sans', sans-serif;
-  font-size: 0.8rem;
+  font-size: 1rem;
   padding: 0.4rem 0.875rem;
   cursor: pointer;
   transition: all 0.2s;
